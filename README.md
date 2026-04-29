@@ -88,6 +88,9 @@ streamlit run app.py
 - Bullish/Bearish signals
 - Candlestick charts
 - Portfolio comparison
+## Screenshot
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/58c0e3c3-fef4-4a4b-b3de-b48d54c7d31c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d020a816-ab1e-4380-b342-75d6f33ac2d9" />
 
 ## Author
 
