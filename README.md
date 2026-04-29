@@ -124,38 +124,97 @@ streamlit run app.py
 ---
 
 # 🇹🇷 Proje Açıklaması (Türkçe)
+# 📈 Hisse Senedi Fiyat Takip Paneli
 
-Bu proje, **Python ile hisse senedi fiyat analizi ve görselleştirme** amacıyla geliştirilmiş bir veri bilimi projesidir.
+Bu proje, **yfinance, Pandas, Matplotlib ve Streamlit** kullanılarak geliştirilmiş, hisse senedi fiyatlarını analiz etmeye ve piyasa trendlerini görselleştirmeye yönelik bir Python veri bilimi projesidir.
 
 ## Özellikler
 
-- Yahoo Finance API ile hisse verisi çekme  
-- Farklı hisse senetleri seçebilme  
-- Farklı zaman aralıklarında analiz yapabilme  
-- 7 ve 30 günlük hareketli ortalama (Moving Average) analizi  
-- Günlük getiri (Daily Return) hesaplama  
-- En iyi ve en kötü işlem günlerini bulma  
-- Streamlit ile etkileşimli dashboard arayüzü
+- Yahoo Finance API (`yfinance`) ile hisse verisi çekme  
+- Etkileşimli dashboard üzerinden farklı hisseler seçebilme  
+- Farklı zaman aralıkları seçebilme:
+  - 1 ay  
+  - 3 ay  
+  - 6 ay  
+  - 1 yıl  
+  - 5 yıl  
 
-## Dashboard’da Gösterilen Metrikler
+## İçerdiği Analizler
+
+- Kapanış fiyatı trend görselleştirmesi  
+- 7 günlük hareketli ortalama (Moving Average)  
+- 30 günlük hareketli ortalama  
+- Günlük getiri hesaplama  
+- Ortalama günlük getiri analizi  
+- En iyi performans gösteren gün  
+- En kötü performans gösteren gün  
+
+## Dashboard Metrikleri
+
+Streamlit panelinde gösterilenler:
 
 - Güncel fiyat  
 - Ortalama günlük getiri  
 - En iyi gün  
-- En kötü gün
+- En kötü gün  
 
 ## Kullanılan Teknolojiler
 
-- Python
-- Pandas
-- yfinance
-- Matplotlib
-- Streamlit
+- Python  
+- Pandas  
+- yfinance  
+- Matplotlib  
+- Streamlit  
 
-## Gelecekte Eklenebilecek Özellikler
+## Proje Yapısı
 
-- Volatilite analizi  
-- İşlem hacmi grafikleri  
+```bash
+stock-price-dashboard/
+│
+├── analysis.ipynb
+├── app.py
+├── requirements.txt
+└── README.md
+```
+
+## Kurulum
+
+Repoyu klonlayın:
+
+```bash
+git clone https://github.com/kullaniciadi/stock-price-dashboard.git
+cd stock-price-dashboard
+```
+
+Gerekli paketleri kurun:
+
+```bash
+pip install -r requirements.txt
+```
+
+Dashboard'u çalıştırın:
+
+```bash
+streamlit run app.py
+```
+
+## Örnek Hisse Sembolleri
+
+- AAPL
+- NVDA
+- TSLA
+- GOOGL
+- THYAO.IS
+- BTC-USD
+
+## Gelecekte Eklenebilecek Geliştirmeler
+
+- Hacim (Volume) analizi  
+- Volatilite metrikleri  
 - Bullish/Bearish trend sinyalleri  
 - Candlestick grafikler  
-- Portföy karşılaştırmaları
+- Portföy karşılaştırması  
+
+## Geliştirici
+
+Sümeyye
